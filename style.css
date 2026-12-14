@@ -23,11 +23,12 @@ div.kartu-profil {
   box-shadow: 0 4px 8px rgba(0, 0, 0, 0);
   text-align: center;
 }
-div.kartu-profil img{
+
+div.kartu-profil img {
   border-radius: 50%;
   border: 6px solid #4A5BDA;
 }
- 
+
 .navigasi {
   background-color: #8888CE;
   padding: 10px;
@@ -95,11 +96,12 @@ div.kartu-kontak {
   height: 150px;
   object-fit: cover;
 }
-.galeri-item p{
+
+.galeri-item p {
   padding: 0px;
   line-height: 0.5;
 }
 
-#input-makanan{
-  width:2em;
+#input-makanan {
+  width: 2em;
 }

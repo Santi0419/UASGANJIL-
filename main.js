@@ -1,31 +1,31 @@
 //variabel untuk menyimpan potensi makan kucing 
 //dengan nilai awal nol(0)
 let porsi = 0
- 
+
 // siapkan aset di variabel 
-let suaramakan  = new Audio("koin.mp3")
+let suaramakan = new Audio("koin.mp3")
 let suaramain = new Audio("tarik.mp3")
 let suarareset = new Audio("reset.mp3")
 
 function tabung() {
   //efek suara makan 
-  suaramakan.currentTime =0
+  suaramakan.currentTime = 0
   suaramakan.play()
   // 1 ambil teks dari input kotak teks
   let teksinput = document.getElementById('input-tabung').value
   // 2 ubah string menjadi angka 
   let jumlahmakanan = Number(teksinput)
   // 3 oprasi penjumlahan anggka
-porsi = porsi + jumlahmakanan
+  porsi = porsi + jumlahmakanan
   
-  updateTampilan()  
+  updateTampilan()
 }
-  
-  //fungsi untuk memperbarui tampilan html
+
+//fungsi untuk memperbarui tampilan html
 function updateTampilan() {
   // update angka
   document.getElementById('teks-porsi').innerText = porsi
-
+  
   // INI HARUS DI DALAM FUNGSI, JANGAN DI LUAR!
   if (porsi >= 20) {
     document.getElementById('foto-koin').src = "D.jpg"
